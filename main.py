@@ -39,77 +39,77 @@ OPENBB_DOCS_TOOLS = {
     },
     
     # Widget Configuration
-    "widget-configuration_category-subcategory": {
+    "widget-cfg_category-subcategory": {
         "description": "Documentation for widget category and subcategory configuration",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-configuration/category-subcategory.md"
     },
-    "widget-configuration_error-handling": {
+    "widget-cfg_error-handling": {
         "description": "Documentation for widget error handling",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-configuration/error-handling.md"
     },
-    "widget-configuration_grid-size": {
+    "widget-cfg_grid-size": {
         "description": "Documentation for widget grid size configuration",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-configuration/grid-size.md"
     },
-    "widget-configuration_refetch-interval": {
+    "widget-cfg_refetch-interval": {
         "description": "Documentation for widget refetch interval configuration",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-configuration/refetch-interval.md"
     },
-    "widget-configuration_render-functions": {
+    "widget-cfg_render-functions": {
         "description": "Documentation for widget render functions",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-configuration/render-functions.md"
     },
-    "widget-configuration_run-button": {
+    "widget-cfg_run-button": {
         "description": "Documentation for widget run button configuration",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-configuration/run-button.md"
     },
-    "widget-configuration_stale-time": {
+    "widget-cfg_stale-time": {
         "description": "Documentation for widget stale time configuration",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-configuration/stale-time.md"
     },
     
     # Widget Parameters
-    "widget-parameters_advanced-dropdown": {
+    "widget-params_advanced-dropdown": {
         "description": "Documentation for advanced dropdown widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/advanced-dropdown.md"
     },
-    "widget-parameters_boolean-toggle": {
+    "widget-params_boolean-toggle": {
         "description": "Documentation for boolean toggle widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/boolean-toggle.md"
     },
-    "widget-parameters_cell-click-grouping": {
+    "widget-params_cell-click-grouping": {
         "description": "Documentation for cell click grouping in widgets",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/cell-click-grouping.md"
     },
-    "widget-parameters_date-picker": {
+    "widget-params_date-picker": {
         "description": "Documentation for date picker widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/date-picker.md"
     },
-    "widget-parameters_dependent-dropdown": {
+    "widget-params_dependent-dropdown": {
         "description": "Documentation for dependent dropdown widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/dependent-dropdown.md"
     },
-    "widget-parameters_dropdown": {
+    "widget-params_dropdown": {
         "description": "Documentation for dropdown widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/dropdown.md"
     },
-    "widget-parameters_input-form": {
+    "widget-params_input-form": {
         "description": "Documentation for input form widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/input-form.md"
     },
-    "widget-parameters_number-input": {
+    "widget-params_number-input": {
         "description": "Documentation for number input widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/number-input.md"
     },
-    "widget-parameters_parameter-grouping": {
+    "widget-params_parameter-grouping": {
         "description": "Documentation for parameter grouping in widgets",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/parameter-grouping.md"
     },
-    "widget-parameters_parameter-positioning": {
+    "widget-params_parameter-positioning": {
         "description": "Documentation for parameter positioning in widgets",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/parameter-positioning.md"
     },
-    "widget-parameters_text-input": {
+    "widget-params_text-input": {
         "description": "Documentation for text input widget parameters",
         "context": "https://raw.githubusercontent.com/OpenBB-finance/openbb-docs/main/content/workspace/developers/widget-parameters/text-input.md"
     },
