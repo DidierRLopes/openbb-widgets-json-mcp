@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/didierrlopes-openbb-widgets-json-mcp-badge.png)](https://mseep.ai/app/didierrlopes-openbb-widgets-json-mcp)
+
 # OpenBB Widgets JSON MCP Server
 
 An MCP server that exposes the OpenBB widgets.json specification as structured, callable tools. Instead of parsing long-form documentation, developers (and AI coding assistants like Claude Code) can directly query widget types, inputs, and configuration examples through this server.
